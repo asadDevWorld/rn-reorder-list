@@ -1,5 +1,7 @@
 # rn-reorder-list
 
+[![npm](https://img.shields.io/npm/v/@asaddevworld/reorder-list)](https://www.npmjs.com/package/@asaddevworld/reorder-list)
+
 Reorderable list and grid for React Native. Long-press a row to lift it, drag it while the others slide out of the way, drop it. The list scrolls by itself near the edges, haptics mark pick-up and drop, screen-reader users get "Move up" and "Move down" actions, and a history hook gives you undo, redo, and a time-machine view. Dragging runs on the UI thread with Reanimated and Gesture Handler.
 
 

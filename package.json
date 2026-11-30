@@ -1,5 +1,5 @@
 {
-  "name": "rn-reorder-list",
+  "name": "@asaddevworld/reorder-list",
   "version": "0.1.0",
   "description": "Reorderable list and grid for React Native: long-press or handle drag, auto scroll, haptics, accessibility actions, undo history",
   "main": "./lib/module/index.js",
@@ -65,7 +65,8 @@
   },
   "homepage": "https://github.com/asadDevWorld/rn-reorder-list#readme",
   "publishConfig": {
-    "registry": "https://registry.npmjs.org/"
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
   },
   "devDependencies": {
     "@eslint/compat": "^2.1.1",

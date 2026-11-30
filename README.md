@@ -13,13 +13,13 @@ _Demo recorded on the iOS Simulator from the example app: [docs/demo.mp4](docs/d
 ## Install
 
 ```bash
-npm install rn-reorder-list react-native-reanimated react-native-worklets react-native-gesture-handler
+npm install @asaddevworld/reorder-list react-native-reanimated react-native-worklets react-native-gesture-handler
 ```
 
 With Expo:
 
 ```bash
-npx expo install rn-reorder-list react-native-reanimated react-native-worklets react-native-gesture-handler
+npx expo install @asaddevworld/reorder-list react-native-reanimated react-native-worklets react-native-gesture-handler
 ```
 
 Requires React Native 0.76 or newer, Reanimated 4, and Gesture Handler 3, with `GestureHandlerRootView` at the root of the app.
@@ -27,7 +27,7 @@ Requires React Native 0.76 or newer, Reanimated 4, and Gesture Handler 3, with `
 ## Usage
 
 ```tsx
-import { ReorderList } from 'rn-reorder-list';
+import { ReorderList } from '@asaddevworld/reorder-list';
 
 function Tasks() {
   const [items, setItems] = useState(TASKS);

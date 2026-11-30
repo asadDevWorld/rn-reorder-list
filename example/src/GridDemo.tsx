@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
-import { ReorderList } from 'rn-reorder-list';
+import { ReorderList } from '@asaddevworld/reorder-list';
 import { PHOTO_COLORS } from './data';
 import { haptic } from './haptics';
 import { colors } from './theme';

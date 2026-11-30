@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
-import { DragHandle, ReorderList } from 'rn-reorder-list';
+import { DragHandle, ReorderList } from '@asaddevworld/reorder-list';
 import { TASKS, type Task } from './data';
 import { haptic } from './haptics';
 import { Row } from './Row';

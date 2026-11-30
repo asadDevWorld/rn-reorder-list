@@ -1,5 +1,5 @@
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { ReorderList, useReorderHistory } from 'rn-reorder-list';
+import { ReorderList, useReorderHistory } from '@asaddevworld/reorder-list';
 import { TASKS, type Task } from './data';
 import { haptic } from './haptics';
 import { Row } from './Row';

@@ -6,11 +6,11 @@ Reorderable list and grid for React Native. Long-press a row to lift it, drag it
 
 
 
-https://github.com/user-attachments/assets/cc87cb6b-b5b3-4fc7-9f25-45905cd475f3
+<a href="https://github.com/asadDevWorld/rn-reorder-list/blob/main/docs/demo.mp4"><img src="https://raw.githubusercontent.com/asadDevWorld/rn-reorder-list/main/docs/demo.gif" width="300" alt="rn-reorder-list demo" /></a>
 
 
 
-_Demo recorded on the iOS Simulator from the example app: [docs/demo.mp4](docs/demo.mp4)._
+_Demo recorded on the iOS Simulator from the example app, shown at 2x speed. Full video: [docs/demo.mp4](docs/demo.mp4)._
 
 ## Install
 

@@ -1,6 +1,6 @@
 {
   "name": "@asaddevworld/reorder-list",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Reorderable list and grid for React Native: long-press or handle drag, auto scroll, haptics, accessibility actions, undo history",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
